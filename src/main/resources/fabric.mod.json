@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "three_lives",
+  "version": "${version}",
+  "name": "Three Lives",
+  "description": "Server-side 3-lives hardcore project mod with combat tagging, downed state, revive, bounties, and duels.",
+  "authors": ["Mythos"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "de.mythos.threelives.ThreeLivesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
